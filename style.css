@@ -1,0 +1,66 @@
+body {
+    background: linear-gradient(
+      200deg,
+      rgba(140, 25, 50, 0.35) 0%,
+      rgba(140, 25, 50, 0) 40%
+    ),
+    radial-gradient(
+      ellipse at 70% 15%,
+      #5c0e22 0%,
+      #3a0817 30%,
+      transparent 65%
+    ),
+    radial-gradient(
+      ellipse at center,
+      #2a050f 0%,
+      #130207 55%,
+      #050001 100%
+    );
+  background-color: #0a0103;
+  background-color: #0a0103;
+  border: 2px solid rgba(220, 198, 160, 0.55);
+  animation: 1s fadeIn ease-in;
+  min-height: 100vh;
+}
+@media (max-width: 768px) {
+#mc {
+    font-size: 2rem;
+    font-family: "Limelight", sans-serif;
+    color: beige;
+    display: flex;
+    justify-content: center;
+    white-space: nowrap;
+}
+#f1, #f2 {
+    position: static;
+  display: block;
+  width: 92%;
+  height: auto;
+  margin: 2rem auto;
+  border-radius: 10%
+}
+
+#p, #fp, #fim {
+    font-size: 2rem;
+    font-family: "Limelight", sans-serif;
+    color: beige;
+    display: flex;
+    justify-content: center;
+    position: static;
+  display: block;
+  width: 92%;
+  height: auto;
+  margin: 2rem auto;
+}
+#f3 {
+position: static;
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+#f3 {
+      border-top-right-radius: 16px;
+    border-top-left-radius: 16px;
+}
+}
